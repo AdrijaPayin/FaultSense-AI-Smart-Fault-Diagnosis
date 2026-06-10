@@ -1,6 +1,5 @@
 # 🔧 FaultSense AI — Smart Fault Diagnosis System
 
-> **Project 3** from Prof. Satyajit Chakrabarti's Engineering AI Projects Series
 
 An AI-powered industrial fault diagnosis chatbot that analyzes sensor data and error logs using Claude API to diagnose faults, suggest fixes, and predict failures.
 
